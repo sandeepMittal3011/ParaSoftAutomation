@@ -1,0 +1,30 @@
+{
+  "name": "parasoftautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:prodApp:chrome": "cross-env ENV=prod npx playwright test --project=chromium",
+    "test:prodApp:chrome:allure": "cross-env ENV=prod npx playwright test --project=chromium && allure generate ./allure-results --clean && allure open"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sandeepMittal3011/ParaSoftAutomation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sandeepMittal3011/ParaSoftAutomation/issues"
+  },
+  "homepage": "https://github.com/sandeepMittal3011/ParaSoftAutomation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.1",
+    "@types/node": "^25.2.0",
+    "allure-playwright": "^3.4.5"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
